@@ -60,14 +60,14 @@ SRID: 29193
 * `exemplo de +2 other_fields.`
 
 ### Evidência de teste
-<img src="qgis.png" width="400"/>
+<img src="https://github.com/digital-guard/preserv-BR/raw/main/data/SP/Atibaia/_pk0021.01/qgis.png" width="400"/>
 
 ### Comentários
 exemplo de comentário em layer.
 
 
 # Evidências de teste
-<img src="qgis.png" width="400"/>
+<img src="https://github.com/digital-guard/preserv-BR/raw/main/data/SP/Atibaia/_pk0021.01/qgis.png" width="400"/>
 
 # Comentários gerais
 Parcel e building incompletos. Sem nome de logradouro, alguns número de porta nulos (&quot;0&quot;) e cobertura parcial de lotes (veja evidências).
