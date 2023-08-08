@@ -8,7 +8,7 @@ Exemplo da *rua José Canuto* que está correto no mapa da prefeitura (pacote `0
 
 ![image](https://github.com/digital-guard/preserv-BR/assets/4673289/c1ced6b4-47fe-4384-bd18-1ebae7c5411d)
 
-![image](https://github.com/digital-guard/preserv-BR/assets/1651447/53fd04ff-fa3d-49ed-a893-c4724471a1aa)
+![image](https://github.com/digital-guard/preserv-BR/assets/4673289/9a5c28c6-7d81-4505-aae7-21efc50fbaf0)
 
 
 ...
