@@ -6,7 +6,7 @@ Com dados de [ES/CachoeiroItapemirim/_pk0091.01](https://git.digital-guard.org/p
 
 Exemplo da *rua José Canuto* que está correto no mapa da prefeitura (pacote `0091.01`), portanto pode ser utilizado para corrigir o OSM.
 
-![image](https://github.com/digital-guard/preserv-BR/assets/1651447/9d89930e-6b2b-47fc-9e92-e37f32e593d2)
+![image](https://github.com/digital-guard/preserv-BR/assets/4673289/c1ced6b4-47fe-4384-bd18-1ebae7c5411d)
 
 ![image](https://github.com/digital-guard/preserv-BR/assets/1651447/53fd04ff-fa3d-49ed-a893-c4724471a1aa)
 
