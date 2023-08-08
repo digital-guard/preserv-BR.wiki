@@ -10,5 +10,4 @@ Exemplo da *rua José Canuto* que está correto no mapa da prefeitura (pacote `0
 
 ![image](https://github.com/digital-guard/preserv-BR/assets/4673289/9a5c28c6-7d81-4505-aae7-21efc50fbaf0)
 
-
 ...
