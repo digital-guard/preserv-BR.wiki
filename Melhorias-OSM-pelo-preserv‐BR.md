@@ -3,7 +3,7 @@ A seguir oportunidades de melhoria dos mapas OpenStreetMap-Brasil através dos m
 Os pacotes das cidades integrantes do projeto serão progressivamente publicadas nesta página conforme são revistos e acompanhados de metadados.
 
 Para cada cidade, no primeiro parágrafo, estarão disponíveis links para:
-* **Readme do pacote** - metadados dos arquivos, contagem de elementos, detalhes técnicos etc. É o 
+* **Readme do pacote** - metadados dos arquivos, contagem de elementos, detalhes técnicos etc. do pacote.
 * **Visualização** - preview do mapa na plataforma ArcGIS Online da Esri, nossa parcera no projeto.
 * **Download** - para baixar o material em formato geoprocessável (shp, geojson, etc) para abrir no QGIS ou JOSM.
 
@@ -11,7 +11,7 @@ Use o menu à direita para navegar pelas as cidades. Recomendamos que visite est
 
 ## ES-CachoeiroItapemirim
 
-Com dados de Cachoeiro do Itapemirim/ES ([Readme pacote 0091.01](https://git.digital-guard.org/preserv-BR/tree/main/data/ES/CachoeiroItapemirim/_pk0091.01) - [Visualização](https://addressforall.maps.arcgis.com/apps/mapviewer/index.html?layers=86adf6ff4ffd4b0b878b52be92b0e7e5) - [Download](https://dl.digital-guard.org/out/a4a_br_es_cachoeiroitapemirim_via_7600009101601.zip)) detectamos as seguintes evidências para melhora.
+Com dados de **Cachoeiro do Itapemirim/ES** ([Readme pacote 0091.01](https://git.digital-guard.org/preserv-BR/tree/main/data/ES/CachoeiroItapemirim/_pk0091.01) - [Visualização](https://addressforall.maps.arcgis.com/apps/mapviewer/index.html?layers=86adf6ff4ffd4b0b878b52be92b0e7e5) - [Download](https://dl.digital-guard.org/out/a4a_br_es_cachoeiroitapemirim_via_7600009101601.zip)) detectamos as seguintes evidências para melhora.
 
 Exemplo da *rua José Canuto* que está correto no mapa da prefeitura (pacote `0091.01`), portanto pode ser utilizado para corrigir o OSM.
 
