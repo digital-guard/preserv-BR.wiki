@@ -4,7 +4,7 @@ Os pacotes das cidades integrantes do projeto serão progressivamente publicadas
 
 Para cada cidade, no primeiro parágrafo, estarão disponíveis links para:
 * **Readme do pacote** - metadados dos arquivos, contagem de elementos, detalhes técnicos etc. É o 
-* **Visualização** - preview do mapa na plataforma ArcGiS Online da Esri, nossa parcera no projeto.
+* **Visualização** - preview do mapa na plataforma ArcGIS Online da Esri, nossa parcera no projeto.
 * **Download** - para baixar o material em formato geoprocessável (shp, geojson, etc) para abrir no QGIS ou JOSM.
 
 Use o menu à direita para navegar pelas as cidades. Recomendamos que visite esta página para novas publicações.
